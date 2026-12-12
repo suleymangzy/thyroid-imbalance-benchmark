@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/environment_info.json
+results/tables/*.csv
+results/tables/*.json
+results/figures/*.png
